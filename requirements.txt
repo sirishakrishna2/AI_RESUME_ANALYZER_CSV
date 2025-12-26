@@ -1,0 +1,11 @@
+streamlit
+pandas
+pdfplumber
+python-docx
+python-dotenv
+pydantic
+
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-google-genai
+google-generativeai
